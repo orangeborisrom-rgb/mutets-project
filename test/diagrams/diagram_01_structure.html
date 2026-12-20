@@ -1,0 +1,347 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><style>
+    
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: -apple-system, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+  background: #ffffff;
+  color: #162436;
+  padding: 28px;
+}
+.canvas {
+  background: #ffffff;
+  border: 1.5px solid #dbe3ee;
+  border-radius: 16px;
+  padding: 26px 30px;
+}
+.kicker {
+  font-size: 11px; font-weight: 700; letter-spacing: 0.08em;
+  text-transform: uppercase; color: #1d5b96; margin-bottom: 6px;
+}
+h1 { font-size: 22px; font-weight: 800; color: #0f2744; line-height: 1.25; }
+.subtitle { font-size: 12.5px; color: #52657a; margin-top: 5px; margin-bottom: 18px; }
+.legend { display: flex; flex-wrap: wrap; gap: 16px; margin-bottom: 18px; font-size: 11.5px; color: #33475b; }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+.dot { width: 11px; height: 11px; border-radius: 3px; display: inline-block; }
+.footer { margin-top: 16px; padding-top: 10px; border-top: 1px solid #e6ecf3; display: flex; justify-content: space-between; font-size: 10.5px; color: #6c7f93; }
+
+    body { width: 1700px; padding: 20px; }
+    .hub {
+      margin: 0 auto 0; max-width: 1120px;
+      background: linear-gradient(135deg, #0f2744 0%, #1d5b96 100%);
+      color: #fff; border-radius: 14px; padding: 16px 24px; text-align: center;
+      box-shadow: 0 6px 18px rgba(15,39,68,0.14);
+    }
+    .hub-k { font-size: 11px; letter-spacing: .09em; text-transform: uppercase; opacity: .82; font-weight: 700; }
+    .hub-t { font-size: 19px; font-weight: 800; margin-top: 4px; }
+    .hub-s { font-size: 12px; opacity: .9; margin-top: 5px; }
+    .tree-svg { width: 100%; height: 48px; display: block; }
+    .grid { display: grid; grid-template-columns: 1.08fr 0.92fr 1.08fr 1.08fr 0.86fr; gap: 12px; align-items: start; }
+    .col { border: 1.2px solid #d5dfec; border-radius: 12px; overflow: hidden; background: #f8fafd; }
+    .col-head { color: #fff; padding: 10px 12px; position: relative; }
+    .col-code { font-size: 10.5px; font-weight: 700; opacity: .88; text-transform: uppercase; letter-spacing: .06em; }
+    .col-title { font-size: 14px; font-weight: 800; margin-top: 2px; }
+    .col-cnt { position: absolute; right: 10px; top: 10px; font-size: 10px; font-weight: 700; background: rgba(255,255,255,.22); padding: 2px 7px; border-radius: 99px; }
+    .col-body { padding: 8px; display: flex; flex-direction: column; gap: 7px; }
+    .doc-card { border: 1px solid; border-left-width: 4px; border-radius: 8px; padding: 7px 9px; }
+    .doc-top { display: flex; justify-content: space-between; align-items: center; gap: 6px; margin-bottom: 3px; }
+    .doc-short { font-size: 11px; font-weight: 800; }
+    .doc-tag { font-size: 8.2px; font-weight: 700; color: #fff; padding: 1.5px 5px; border-radius: 4px; white-space: nowrap; letter-spacing: .03em; }
+    .doc-full { font-size: 9.2px; line-height: 1.32; color: #26384d; }
+    .cross { margin-top: 14px; background: #f1f5fa; border: 1px dashed #93abc7; border-radius: 10px; padding: 9px 14px; font-size: 10.5px; color: #1e3a5f; display: flex; flex-wrap: wrap; gap: 18px; }
+    .cross b { color: #0f2744; }
+    </style></head><body>
+    <div class="canvas">
+      <div class="kicker">Рисунок 1 · Главная архитектурная схема связей нормативной базы</div>
+      <h1>Структура связей: функционал главного специалиста-эксперта СКУ Ростехнадзора → полные наименования НПА</h1>
+      <div class="subtitle">Объединяет все 16 предоставленных документов (15 DOCX + 1 PDF) и 15 дополнительно включённых нормативных правовых актов (всего 31 позиция)</div>
+      <div class="legend">
+        <span><i class="dot" style="background:#0e7c5b;"></i>Из архива пользователя (действует / справочно)</span>
+        <span><i class="dot" style="background:#0369a1;"></i>Добавлен нами для раскрытия функционала</span>
+        <span><i class="dot" style="background:#b76e00;"></i>Переходный / образец другого управления</span>
+        <span><i class="dot" style="background:#b42318;"></i>Положение утратило силу (архив)</span>
+      </div>
+      <div class="hub">
+        <div class="hub-k">Северо-Кавказское управление Ростехнадзора · Краснодар, ул. Ставропольская, 4 · Приказ № 203</div>
+        <div class="hub-t">Главный специалист-эксперт (категория «специалисты», старшая группа)</div>
+        <div class="hub-s">3 ключевые функции: (А) Рассмотрение обращений · (Б) ГИС и ЕРВК · (В) Госуслуга по аттестации (ПБ, ГТС, электроэнергетика)</div>
+      </div>
+      <svg class="tree-svg" viewBox="0 0 1640 48" preserveAspectRatio="none">
+        <line x1="820" y1="0" x2="820" y2="20" stroke="#1d5b96" stroke-width="2.5"/>
+        <line x1="170" y1="20" x2="1485" y2="20" stroke="#1d5b96" stroke-width="2.5"/>
+        <line x1="170" y1="20" x2="170" y2="48" stroke="#1e3a5f" stroke-width="2.5"/>
+        <line x1="505" y1="20" x2="505" y2="48" stroke="#0e7c5b" stroke-width="2.5"/>
+        <line x1="830" y1="20" x2="830" y2="48" stroke="#1d5b96" stroke-width="2.5"/>
+        <line x1="1180" y1="20" x2="1180" y2="48" stroke="#7c3aed" stroke-width="2.5"/>
+        <line x1="1485" y1="20" x2="1485" y2="48" stroke="#b76e00" stroke-width="2.5"/>
+        <circle cx="820" cy="20" r="4" fill="#1d5b96"/>
+      </svg>
+      <div class="grid">
+        <div class="col">
+          <div class="col-head" style="background:#1E3A5F;">
+            <div class="col-code">Блок 0</div>
+            <div class="col-title">Общеобразовательный</div>
+            <div class="col-cnt">8 док.</div>
+          </div>
+          <div class="col-body">
+            <div class="doc-card" style="background:#f4f8f6;border-color:#0e7c5b;color:#0a4d39;">
+              <div class="doc-top">
+                <span class="doc-short">ПП РФ № 401</span>
+                <span class="doc-tag" style="background:#0e7c5b;">ИЗ АРХИВА</span>
+              </div>
+              <div class="doc-full">Постановление Правительства Российской Федерации от 30 июля 2004 г. № 401 «О Федеральной службе по экологическому, технологическому и атомному надзору» (с учётом изменений, включая постановление от 26 июня 2026 г. № 790)</div>
+            </div>
+            <div class="doc-card" style="background:#f4f8f6;border-color:#0e7c5b;color:#0a4d39;">
+              <div class="doc-top">
+                <span class="doc-short">Приказ Ростехнадзора № 203</span>
+                <span class="doc-tag" style="background:#0e7c5b;">ИЗ АРХИВА</span>
+              </div>
+              <div class="doc-full">Приказ Федеральной службы по экологическому, технологическому и атомному надзору от 9 июня 2026 г. № 203 «Об утверждении Положения о Северо-Кавказском управлении Федеральной службы по экологическому, технологическому и атомному надзору»</div>
+            </div>
+            <div class="doc-card" style="background:#f4f8f6;border-color:#0e7c5b;color:#0a4d39;">
+              <div class="doc-top">
+                <span class="doc-short">Обзор структуры СКУ</span>
+                <span class="doc-tag" style="background:#0e7c5b;">ИЗ АРХИВА</span>
+              </div>
+              <div class="doc-full">Информационно-аналитический обзор структуры, отделов и взаимодействия Северо-Кавказского управления Ростехнадзора (по открытым источникам и Положению № 203)</div>
+            </div>
+            <div class="doc-card" style="background:#f4f8f6;border-color:#0e7c5b;color:#0a4d39;">
+              <div class="doc-top">
+                <span class="doc-short">ФЗ № 79-ФЗ</span>
+                <span class="doc-tag" style="background:#0e7c5b;">ИЗ АРХИВА</span>
+              </div>
+              <div class="doc-full">Федеральный закон от 27 июля 2004 г. № 79-ФЗ «О государственной гражданской службе Российской Федерации»</div>
+            </div>
+            <div class="doc-card" style="background:#fff8eb;border-color:#d97706;color:#7c4a03;">
+              <div class="doc-top">
+                <span class="doc-short">Должностной регламент (образец)</span>
+                <span class="doc-tag" style="background:#b76e00;">ОБРАЗЕЦ (КАВК. УПР.)</span>
+              </div>
+              <div class="doc-full">Должностной регламент главного специалиста-эксперта межрегионального отдела контрольно-правового обеспечения Кавказского управления Ростехнадзора (код должности 11-3-4-011)</div>
+            </div>
+            <div class="doc-card" style="background:#f4f8f6;border-color:#0e7c5b;color:#0a4d39;">
+              <div class="doc-top">
+                <span class="doc-short">Приказ № 271 (Регламент)</span>
+                <span class="doc-tag" style="background:#0e7c5b;">ИЗ АРХИВА</span>
+              </div>
+              <div class="doc-full">Приказ Ростехнадзора от 1 июня 2011 г. № 271 «Об утверждении Регламента Федеральной службы по экологическому, технологическому и атомному надзору» (в ред. приказа от 12 мая 2025 г. № 160; рег. Минюста № 21281 от 07.07.2011)</div>
+            </div>
+            <div class="doc-card" style="background:#f0f9ff;border-color:#0284c7;color:#0c4a6e;">
+              <div class="doc-top">
+                <span class="doc-short">ФЗ № 273-ФЗ</span>
+                <span class="doc-tag" style="background:#0369a1;">ДОБАВЛЕН НАМИ</span>
+              </div>
+              <div class="doc-full">Федеральный закон от 25 декабря 2008 г. № 273-ФЗ «О противодействии коррупции»</div>
+            </div>
+            <div class="doc-card" style="background:#f0f9ff;border-color:#0284c7;color:#0c4a6e;">
+              <div class="doc-top">
+                <span class="doc-short">Указ Президента № 885</span>
+                <span class="doc-tag" style="background:#0369a1;">ДОБАВЛЕН НАМИ</span>
+              </div>
+              <div class="doc-full">Указ Президента Российской Федерации от 12 августа 2002 г. № 885 «Об утверждении общих принципов служебного поведения государственных служащих»</div>
+            </div></div>
+        </div>
+        <div class="col">
+          <div class="col-head" style="background:#0E7C5B;">
+            <div class="col-code">Блок А</div>
+            <div class="col-title">Обращения</div>
+            <div class="col-cnt">4 док.</div>
+          </div>
+          <div class="col-body">
+            <div class="doc-card" style="background:#f4f8f6;border-color:#0e7c5b;color:#0a4d39;">
+              <div class="doc-top">
+                <span class="doc-short">ФЗ № 59-ФЗ</span>
+                <span class="doc-tag" style="background:#0e7c5b;">ИЗ АРХИВА</span>
+              </div>
+              <div class="doc-full">Федеральный закон от 2 мая 2006 г. № 59-ФЗ «О порядке рассмотрения обращений граждан Российской Федерации»</div>
+            </div>
+            <div class="doc-card" style="background:#f0f9ff;border-color:#0284c7;color:#0c4a6e;">
+              <div class="doc-top">
+                <span class="doc-short">ФЗ № 8-ФЗ</span>
+                <span class="doc-tag" style="background:#0369a1;">ДОБАВЛЕН НАМИ</span>
+              </div>
+              <div class="doc-full">Федеральный закон от 9 февраля 2009 г. № 8-ФЗ «Об обеспечении доступа к информации о деятельности государственных органов и органов местного самоуправления»</div>
+            </div>
+            <div class="doc-card" style="background:#f0f9ff;border-color:#0284c7;color:#0c4a6e;">
+              <div class="doc-top">
+                <span class="doc-short">ПП РФ № 2334 (ПОС)</span>
+                <span class="doc-tag" style="background:#0369a1;">ДОБАВЛЕН НАМИ</span>
+              </div>
+              <div class="doc-full">Постановление Правительства Российской Федерации от 27 декабря 2023 г. № 2334 «Об утверждении Правил использования ФГИС «Единый портал государственных и муниципальных услуг (функций)» для направления гражданами обращений и сообщений…»</div>
+            </div>
+            <div class="doc-card" style="background:#f0f9ff;border-color:#0284c7;color:#0c4a6e;">
+              <div class="doc-top">
+                <span class="doc-short">КоАП РФ (ст. 5.59, 5.39, 5.63)</span>
+                <span class="doc-tag" style="background:#0369a1;">ДОБАВЛЕН НАМИ</span>
+              </div>
+              <div class="doc-full">Кодекс Российской Федерации об административных правонарушениях от 30 декабря 2001 г. № 195-ФЗ (статьи 5.59, 5.39 и 5.63)</div>
+            </div></div>
+        </div>
+        <div class="col">
+          <div class="col-head" style="background:#1D5B96;">
+            <div class="col-code">Блок Б</div>
+            <div class="col-title">ГИС и ЕРВК</div>
+            <div class="col-cnt">8 док.</div>
+          </div>
+          <div class="col-body">
+            <div class="doc-card" style="background:#f4f8f6;border-color:#0e7c5b;color:#0a4d39;">
+              <div class="doc-top">
+                <span class="doc-short">ФЗ № 248-ФЗ</span>
+                <span class="doc-tag" style="background:#0e7c5b;">ИЗ АРХИВА</span>
+              </div>
+              <div class="doc-full">Федеральный закон от 31 июля 2020 г. № 248-ФЗ «О государственном контроле (надзоре) и муниципальном контроле в Российской Федерации»</div>
+            </div>
+            <div class="doc-card" style="background:#f4f8f6;border-color:#0e7c5b;color:#0a4d39;">
+              <div class="doc-top">
+                <span class="doc-short">Руководство по ЕРВК и ОПО</span>
+                <span class="doc-tag" style="background:#0e7c5b;">ИЗ АРХИВА</span>
+              </div>
+              <div class="doc-full">Учебно-практическое руководство «ЕРВК (Единый реестр видов контроля): как он связан с ОПО и зачем нужен Ростехнадзору»</div>
+            </div>
+            <div class="doc-card" style="background:#f4f8f6;border-color:#0e7c5b;color:#0a4d39;">
+              <div class="doc-top">
+                <span class="doc-short">ФЗ № 116-ФЗ</span>
+                <span class="doc-tag" style="background:#0e7c5b;">ИЗ АРХИВА</span>
+              </div>
+              <div class="doc-full">Федеральный закон от 21 июля 1997 г. № 116-ФЗ «О промышленной безопасности опасных производственных объектов»</div>
+            </div>
+            <div class="doc-card" style="background:#f0f9ff;border-color:#0284c7;color:#0c4a6e;">
+              <div class="doc-top">
+                <span class="doc-short">ПП РФ № 604 (ЕРКНМ)</span>
+                <span class="doc-tag" style="background:#0369a1;">ДОБАВЛЕН НАМИ</span>
+              </div>
+              <div class="doc-full">Постановление Правительства Российской Федерации от 16 апреля 2021 г. № 604 «Об утверждении Правил формирования и ведения единого реестра контрольных (надзорных) мероприятий…»</div>
+            </div>
+            <div class="doc-card" style="background:#f0f9ff;border-color:#0284c7;color:#0c4a6e;">
+              <div class="doc-top">
+                <span class="doc-short">ПП РФ № 861 (Правила ЕРВК)</span>
+                <span class="doc-tag" style="background:#0369a1;">ДОБАВЛЕН НАМИ</span>
+              </div>
+              <div class="doc-full">Постановление Правительства Российской Федерации от 24 октября 2011 г. № 861 «О федеральных государственных информационных системах, обеспечивающих предоставление в электронной форме государственных и муниципальных услуг (осуществление функций)» (в части Правил формирования и ведения ЕРВК)</div>
+            </div>
+            <div class="doc-card" style="background:#f0f9ff;border-color:#0284c7;color:#0c4a6e;">
+              <div class="doc-top">
+                <span class="doc-short">ПП РФ № 1082</span>
+                <span class="doc-tag" style="background:#0369a1;">ДОБАВЛЕН НАМИ</span>
+              </div>
+              <div class="doc-full">Постановление Правительства Российской Федерации от 30 июня 2021 г. № 1082 «О федеральном государственном надзоре в области промышленной безопасности» (ред. от 2 марта 2026 г.)</div>
+            </div>
+            <div class="doc-card" style="background:#f0f9ff;border-color:#0284c7;color:#0c4a6e;">
+              <div class="doc-top">
+                <span class="doc-short">ПП РФ № 1363 (ГРОПО)</span>
+                <span class="doc-tag" style="background:#0369a1;">ДОБАВЛЕН НАМИ</span>
+              </div>
+              <div class="doc-full">Постановление Правительства Российской Федерации от 3 сентября 2025 г. № 1363 «О регистрации опасных производственных объектов в государственном реестре опасных производственных объектов»</div>
+            </div>
+            <div class="doc-card" style="background:#f0f9ff;border-color:#0284c7;color:#0c4a6e;">
+              <div class="doc-top">
+                <span class="doc-short">ФЗ № 149-ФЗ и № 152-ФЗ</span>
+                <span class="doc-tag" style="background:#0369a1;">ДОБАВЛЕН НАМИ</span>
+              </div>
+              <div class="doc-full">Федеральный закон от 27 июля 2006 г. № 149-ФЗ «Об информации, информационных технологиях и о защите информации» и Федеральный закон от 27 июля 2006 г. № 152-ФЗ «О персональных данных»</div>
+            </div></div>
+        </div>
+        <div class="col">
+          <div class="col-head" style="background:#7C3AED;">
+            <div class="col-code">Блок В</div>
+            <div class="col-title">Аттестация</div>
+            <div class="col-cnt">8 док.</div>
+          </div>
+          <div class="col-body">
+            <div class="doc-card" style="background:#f4f8f6;border-color:#0e7c5b;color:#0a4d39;">
+              <div class="doc-top">
+                <span class="doc-short">ПП РФ № 13</span>
+                <span class="doc-tag" style="background:#0e7c5b;">ИЗ АРХИВА</span>
+              </div>
+              <div class="doc-full">Постановление Правительства Российской Федерации от 13 января 2023 г. № 13 «Об аттестации в области промышленной безопасности, по вопросам безопасности гидротехнических сооружений, безопасности в сфере электроэнергетики» (в ред. от 29.09.2025 № 1489, действ. с 01.01.2026)</div>
+            </div>
+            <div class="doc-card" style="background:#f4f8f6;border-color:#0e7c5b;color:#0a4d39;">
+              <div class="doc-top">
+                <span class="doc-short">Приказ Ростехнадзора № 285</span>
+                <span class="doc-tag" style="background:#0e7c5b;">ИЗ АРХИВА</span>
+              </div>
+              <div class="doc-full">Приказ Федеральной службы по экологическому, технологическому и атомному надзору от 9 августа 2023 г. № 285 «Об утверждении Перечня областей аттестации в области промышленной безопасности, по вопросам безопасности гидротехнических сооружений, безопасности в сфере электроэнергетики» (рег. Минюста № 75153 от 08.09.2023)</div>
+            </div>
+            <div class="doc-card" style="background:#f4f8f6;border-color:#0e7c5b;color:#0a4d39;">
+              <div class="doc-top">
+                <span class="doc-short">Конспект по аттестации</span>
+                <span class="doc-tag" style="background:#0e7c5b;">ИЗ АРХИВА</span>
+              </div>
+              <div class="doc-full">Практический конспект нормативной базы и порядка предоставления государственной услуги «Аттестация в Ростехнадзоре (промбезопасность, ГТС, электроэнергетика)»</div>
+            </div>
+            <div class="doc-card" style="background:#f0f9ff;border-color:#0284c7;color:#0c4a6e;">
+              <div class="doc-top">
+                <span class="doc-short">ФЗ № 117-ФЗ (ст. 9.1)</span>
+                <span class="doc-tag" style="background:#0369a1;">ДОБАВЛЕН НАМИ</span>
+              </div>
+              <div class="doc-full">Федеральный закон от 21 июля 1997 г. № 117-ФЗ «О безопасности гидротехнических сооружений» (статья 9.1)</div>
+            </div>
+            <div class="doc-card" style="background:#f0f9ff;border-color:#0284c7;color:#0c4a6e;">
+              <div class="doc-top">
+                <span class="doc-short">ФЗ № 35-ФЗ (ст. 28.1)</span>
+                <span class="doc-tag" style="background:#0369a1;">ДОБАВЛЕН НАМИ</span>
+              </div>
+              <div class="doc-full">Федеральный закон от 26 марта 2003 г. № 35-ФЗ «Об электроэнергетике» (статья 28.1)</div>
+            </div>
+            <div class="doc-card" style="background:#f0f9ff;border-color:#0284c7;color:#0c4a6e;">
+              <div class="doc-top">
+                <span class="doc-short">Приказ Ростехнадзора № 256</span>
+                <span class="doc-tag" style="background:#0369a1;">ДОБАВЛЕН НАМИ</span>
+              </div>
+              <div class="doc-full">Приказ Федеральной службы по экологическому, технологическому и атомному надзору от 6 июля 2020 г. № 256 «Об утверждении Положения об аттестационных комиссиях по аттестации в области промышленной безопасности, по вопросам безопасности гидротехнических сооружений, безопасности в сфере электроэнергетики»</div>
+            </div>
+            <div class="doc-card" style="background:#f0f9ff;border-color:#0284c7;color:#0c4a6e;">
+              <div class="doc-top">
+                <span class="doc-short">Приказ Ростехнадзора № 459</span>
+                <span class="doc-tag" style="background:#0369a1;">ДОБАВЛЕН НАМИ</span>
+              </div>
+              <div class="doc-full">Приказ Федеральной службы по экологическому, технологическому и атомному надзору от 26 ноября 2020 г. № 459 «Об утверждении Административного регламента Федеральной службы по экологическому, технологическому и атомному надзору предоставления государственной услуги по организации проведения аттестации…» (рег. Минюста № 63872 от 15.06.2021)</div>
+            </div>
+            <div class="doc-card" style="background:#f0f9ff;border-color:#0284c7;color:#0c4a6e;">
+              <div class="doc-top">
+                <span class="doc-short">НК РФ, гл. 25.3</span>
+                <span class="doc-tag" style="background:#0369a1;">ДОБАВЛЕН НАМИ</span>
+              </div>
+              <div class="doc-full">Налоговый кодекс Российской Федерации (часть вторая), глава 25.3 «Государственная пошлина» (ст. 333.16–333.18, пп. 72 п. 1 ст. 333.33, ст. 333.35, 333.40; в ред. ФЗ от 12.07.2024 № 176-ФЗ)</div>
+            </div></div>
+        </div>
+        <div class="col">
+          <div class="col-head" style="background:#B76E00;">
+            <div class="col-code">Блок Г</div>
+            <div class="col-title">Переходные / смежные</div>
+            <div class="col-cnt">3 док.</div>
+          </div>
+          <div class="col-body">
+            <div class="doc-card" style="background:#fef2f2;border-color:#d92d20;color:#7a271a;">
+              <div class="doc-top">
+                <span class="doc-short">ПП РФ № 1365 (архив)</span>
+                <span class="doc-tag" style="background:#b42318;">УТР. СИЛУ</span>
+              </div>
+              <div class="doc-full">Постановление Правительства Российской Федерации от 25 октября 2019 г. № 1365 «О подготовке и об аттестации в области промышленной безопасности, по вопросам безопасности гидротехнических сооружений, безопасности в сфере электроэнергетики»</div>
+            </div>
+            <div class="doc-card" style="background:#fff8eb;border-color:#d97706;color:#7c4a03;">
+              <div class="doc-top">
+                <span class="doc-short">Приказ Ростехнадзора № 140</span>
+                <span class="doc-tag" style="background:#b76e00;">ПЕРЕХОДНЫЙ</span>
+              </div>
+              <div class="doc-full">Приказ Ростехнадзора от 8 апреля 2019 г. № 140 «Об утверждении Административного регламента… предоставления государственной услуги по регистрации опасных производственных объектов в государственном реестре ОПО» (ред. от 24.05.2021 № 187)</div>
+            </div>
+            <div class="doc-card" style="background:#f4f8f6;border-color:#0e7c5b;color:#0a4d39;">
+              <div class="doc-top">
+                <span class="doc-short">Маршрут: ОПО → лицензия</span>
+                <span class="doc-tag" style="background:#0e7c5b;">ИЗ АРХИВА</span>
+              </div>
+              <div class="doc-full">Практическое руководство «От приобретения ОПО до получения лицензии: пошаговый маршрут организации и действия Ростехнадзора»</div>
+            </div></div>
+        </div></div>
+      <div class="cross">
+        <span><b>Сквозные связи между блоками:</b></span>
+        <span>• Приказ № 271 (Блок 0) → разд. XII работает в <b>Блоке А</b>, разд. IX регулирует ЦА ↔ ТО</span>
+        <span>• 116-ФЗ (Блок Б) → ст. 14.1 служит базой промбезопасности в <b>Блоке В</b> и идентификации в <b>Блоке Г</b></span>
+        <span>• 248-ФЗ (Блок Б) → гл. 9 (досудебное обжалование) отделяется от 59-ФЗ в <b>Блоке А</b></span>
+        <span>• ПП РФ № 1363 (Блок Б) → заменил на практике Приказ № 140 (<b>Блок Г</b>) с 01.03.2026</span>
+      </div>
+      <div class="footer">
+        <span>Актуальность проверки нормативной базы: 19 декабря 2026 г.</span>
+        <span>Учебное пособие · Северо-Кавказское управление Ростехнадзора</span>
+      </div>
+    </div></body></html>
