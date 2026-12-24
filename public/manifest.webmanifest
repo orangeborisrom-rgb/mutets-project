@@ -1,0 +1,10 @@
+{
+  "name": "Mutets — ежедневник",
+  "short_name": "Mutets",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f7fb",
+  "theme_color": "#6d5dfc",
+  "description": "Спокойный ежедневник для ясного плана",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
